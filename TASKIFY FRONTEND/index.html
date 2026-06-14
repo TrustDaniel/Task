@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taskify</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Taskify</h1>
+      <p>Manage your daily tasks .</p>
+    </header>
+
+    <section class="form-panel">
+      <h2 id="form-title">Add a new task</h2>
+      <form id="task-form">
+        <input type="hidden" id="task-id" />
+        <label>
+          Title
+          <input type="text" id="title" placeholder="Task title" required />
+        </label>
+        <label>
+          Description
+          <textarea id="description" placeholder="Task description"></textarea>
+        </label>
+        <label>
+          Due date
+          <input type="date" id="dueDate" required />
+        </label>
+        <div class="actions">
+          <button type="submit" id="save-button">Save task</button>
+          <button type="button" id="cancel-button" class="secondary hidden">Cancel</button>
+        </div>
+        <p class="message" id="message"></p>
+      </form>
+    </section>
+
+    <section class="task-list-panel">
+      <h2>Task list</h2>
+      <div id="tasks"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
